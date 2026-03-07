@@ -15,7 +15,7 @@ export default function Hero() {
 
       <div className="mt-6 flex gap-4">
         <a
-          href="https://github.com/Ash-Codename47"
+          href="https://github.com/ashwinkumar-jk"
           className="px-5 py-2 bg-black text-white rounded-lg"
         >
           GitHub
